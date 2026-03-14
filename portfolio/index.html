@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Abdalrhman Ismail – Senior Backend .NET Developer. API Architect, C# Expert, SQL Server & ASP.NET Core specialist based in Egypt." />
+  <meta name="keywords" content=".NET Developer, ASP.NET Core, C#, SQL Server, Backend Developer, REST API, Portfolio" />
+  <title>Abdalrhman Ismail | Backend .NET Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       PAGE LOADER
+  ══════════════════════════════════════ -->
+  <div id="page-loader">
+    <div class="loader-content">
+      <div class="loader-logo">&lt; 3boody Ismail / &gt;</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-text">3bood Ismail Is Comming...</p>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       PARTICLES CANVAS
+  ══════════════════════════════════════ -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ══════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span> 3boody Ismail <span class="logo-bracket"> / &gt; </span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#feedback" class="nav-link">Feedback</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <div class="theme-toggle" id="theme-toggle" title="Toggle Theme">
+          <div class="toggle-track">
+            <i class="fas fa-moon toggle-icon moon"></i>
+            <i class="fas fa-sun toggle-icon sun"></i>
+            <div class="toggle-thumb"></div>
+          </div>
+        </div>
+
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════
+       HERO SECTION
+  ══════════════════════════════════════ -->
+  <section id="home" class="hero-section">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+      <div class="shape shape-4"></div>
+    </div>
+
+    <div class="hero-container">
+      <!-- Left Content -->
+      <div class="hero-content reveal-left">
+        <div class="hero-greeting">
+          <span class="greeting-line"></span>
+          <span class="greeting-text">Hello, I'm</span>
+        </div>
+        <h1 class="hero-name">Abdalrhman <span class="name-accent">Ismail</span></h1>
+        <div class="hero-title-wrapper">
+          <span class="title-prefix">&gt;&nbsp;</span>
+          <span class="typed-text" id="typed-text"></span>
+          <span class="cursor-blink">|</span>
+        </div>
+        <p class="hero-description">
+          Crafting robust, scalable backend systems with .NET & ASP.NET Core.
+          I design clean REST APIs, architect databases, and build the invisible
+          engines that power great products.
+        </p>
+        <div class="hero-buttons">
+          <a href="#" class="btn btn-primary" id="download-cv">
+            <i class="fas fa-download"></i>
+            <span>Download CV</span>
+            <div class="btn-glow"></div>
+          </a>
+          <a href="#projects" class="btn btn-secondary">
+            <i class="fas fa-code"></i>
+            <span>View Projects</span>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number" data-target="3">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Years Exp.</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="20">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="15">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">APIs Built</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Image -->
+      <div class="hero-image-wrapper reveal-right">
+        <div class="image-ring ring-1"></div>
+        <div class="image-ring ring-2"></div>
+        <div class="image-ring ring-3"></div>
+        <div class="hero-image-container">
+          <img src="./images/profile/myy.PNG" alt="Abdalrhman Ismail - Backend .NET Developer" class="hero-img" />
+          <div class="img-overlay-glow"></div>
+        </div>
+        <div class="floating-badge badge-1">
+          <i class="fab fa-microsoft"></i>
+          <span>.NET 8</span>
+        </div>
+        <div class="floating-badge badge-2">
+          <i class="fas fa-database"></i>
+          <span>SQL Server</span>
+        </div>
+        <div class="floating-badge badge-3">
+          <i class="fas fa-code"></i>
+          <span>C# Expert</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-indicator">
+      <div class="scroll-dot"></div>
+      <span>Scroll</span>
+    </a>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       ABOUT SECTION
+  ══════════════════════════════════════ -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// About-Me</span>
+        <h2 class="section-title">About <span class="accent">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <p class="about-story">
+            I'm <strong> Abdalrhman Ismail </strong> , a passionate <strong> Backend .NET Developer </strong> based in Egypt, with a deep love for building the systems that silently power extraordinary user experiences.
+            My journey began during my Computer Science studies at <strong>Zagazig University</strong>, where I discovered the elegance of clean architecture and efficient data systems.
+            Over the years, I've honed my expertise in <strong>ASP.NET Core</strong>, <strong>C#</strong>, and <strong>SQL Server</strong>, designing RESTful APIs that handle thousands of requests with speed and reliability.
+            I believe great backend engineering is invisible — users never notice it, but they always feel it through fast, seamless apps.
+            Beyond the code, I'm obsessed with performance optimization, clean code principles, and applying <strong>SOLID</strong> design patterns to every project I touch.
+            I thrive in collaborative environments, where complex problems become opportunities to engineer elegant, maintainable solutions.
+            My mission is simple: to build backend systems so robust, so scalable, and so clean — that they become the invisible foundation of the next generation of software.
+          </p>
+          <div class="about-tags">
+            <span class="about-tag"><i class="fas fa-map-marker-alt"></i> Egypt</span>
+            <span class="about-tag"><i class="fas fa-envelope"></i> ahmed@example.com</span>
+            <span class="about-tag"><i class="fas fa-briefcase"></i> Open to Work</span>
+            <span class="about-tag"><i class="fas fa-language"></i> Arabic / English</span>
+          </div>
+        </div>
+        <div class="about-visual reveal-right">
+          <div class="code-card">
+            <div class="code-card-header">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="file-name">developer.cs</span>
+            </div>
+            <pre class="code-content"><code><span class="c-kw">public class</span> <span class="c-cls">Ahmed</span> : <span class="c-cls">IDeveloper</span>
+{
+  <span class="c-kw">public string</span> Name <span class="c-op">=</span> <span class="c-str">"Abdalrhman Ismail"</span>;
+  <span class="c-kw">public string</span> Role <span class="c-op">=</span> <span class="c-str">".NET Developer"</span>;
+  <span class="c-kw">public string[]</span> Skills <span class="c-op">=</span> {
+    <span class="c-str">"ASP.NET Core"</span>,
+    <span class="c-str">"C#"</span>, <span class="c-str">"SQL Server"</span>,
+    <span class="c-str">"REST APIs"</span>, <span class="c-str">"EF Core"</span>
+  };
+  <span class="c-kw">public bool</span> IsAvailable <span class="c-op">=</span> <span class="c-kw">true</span>;
+
+  <span class="c-kw">public string</span> <span class="c-fn">GetMission</span>()
+    <span class="c-op">=&gt;</span> <span class="c-str">"Build scalable"</span>
+     <span class="c-op">+</span> <span class="c-str">" backends."</span>;
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       EDUCATION SECTION
+  ══════════════════════════════════════ -->
+  <section id="education" class="section education-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// Education</span>
+        <h2 class="section-title">My <span class="accent">Education</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="education-grid">
+        <div class="edu-card reveal-up" data-delay="0">
+          <div class="edu-card-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="edu-card-body">
+            <span class="edu-year">2019 — 2023</span>
+            <h3 class="edu-degree">Bachelor of Computer Science</h3>
+            <p class="edu-school"><i class="fas fa-university"></i> Zagazig University</p>
+            <p class="edu-desc">Studied core computer science fundamentals including data structures, algorithms, database systems, and software engineering principles. Graduated with honors, specializing in software development with a focus on backend systems and enterprise application design.</p>
+            <div class="edu-tags">
+              <span>Data Structures</span>
+              <span>Algorithms</span>
+              <span>Database Design</span>
+              <span>Software Engineering</span>
+            </div>
+          </div>
+        </div>
+        <div class="edu-card reveal-up" data-delay="150">
+          <div class="edu-card-icon cert"><i class="fas fa-certificate"></i></div>
+          <div class="edu-card-body">
+            <span class="edu-year">2023 — 2024</span>
+            <h3 class="edu-degree">NTI Full-Stack .NET Training</h3>
+            <p class="edu-school"><i class="fas fa-building"></i> National Telecommunications Institute</p>
+            <p class="edu-desc">Intensive professional training covering ASP.NET Core, Entity Framework Core, REST API design, SQL Server optimization, and modern software architecture patterns including Clean Architecture and CQRS.</p>
+            <div class="edu-tags">
+              <span>ASP.NET Core</span>
+              <span>EF Core</span>
+              <span>Clean Architecture</span>
+              <span>REST APIs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       EXPERIENCE SECTION
+  ══════════════════════════════════════ -->
+  <section id="experience" class="section experience-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// Experience</span>
+        <h2 class="section-title">My <span class="accent">Journey</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-line"></div>
+
+        <div class="timeline-item reveal-left" data-delay="0">
+          <div class="timeline-dot"><i class="fas fa-server"></i></div>
+          <div class="timeline-card">
+            <div class="tc-header">
+              <h3>Backend .NET Developer</h3>
+              <span class="tc-date"><i class="fas fa-calendar"></i> 2024 — Present</span>
+            </div>
+            <p class="tc-company"><i class="fas fa-building"></i> Freelance / Remote</p>
+            <p class="tc-desc">Designing and developing high-performance REST APIs using ASP.NET Core 8. Building multi-layered architectures with Clean Architecture principles, implementing JWT authentication, and deploying to cloud environments. Optimizing SQL Server queries to achieve sub-100ms response times.</p>
+            <div class="tc-tech">
+              <span>ASP.NET Core 8</span><span>C#</span><span>SQL Server</span><span>JWT</span><span>Docker</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-right" data-delay="150">
+          <div class="timeline-dot"><i class="fas fa-code-branch"></i></div>
+          <div class="timeline-card">
+            <div class="tc-header">
+              <h3>API Architect & Database Designer</h3>
+              <span class="tc-date"><i class="fas fa-calendar"></i> 2023 — 2024</span>
+            </div>
+            <p class="tc-company"><i class="fas fa-building"></i> Project-Based Work</p>
+            <p class="tc-desc">Architected and built RESTful APIs serving web and mobile clients. Designed complex SQL Server schemas with proper indexing strategies, foreign key relationships, and stored procedures. Implemented Repository Pattern and Unit of Work for clean data access layers.</p>
+            <div class="tc-tech">
+              <span>REST APIs</span><span>EF Core</span><span>Stored Procs</span><span>Repository Pattern</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-left" data-delay="300">
+          <div class="timeline-dot"><i class="fas fa-database"></i></div>
+          <div class="timeline-card">
+            <div class="tc-header">
+              <h3>Junior .NET Developer</h3>
+              <span class="tc-date"><i class="fas fa-calendar"></i> 2022 — 2023</span>
+            </div>
+            <p class="tc-company"><i class="fas fa-building"></i> NTI Training Program</p>
+            <p class="tc-desc">Started backend journey with C# and .NET fundamentals. Built console applications, Windows Forms, and then transitioned into web APIs with ASP.NET Core. Learned database design, normalization, and Entity Framework Core for ORM-based data access.</p>
+            <div class="tc-tech">
+              <span>C#</span><span>.NET 6</span><span>ASP.NET Core</span><span>EF Core</span><span>SQL Server</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SKILLS SECTION
+  ══════════════════════════════════════ -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// Skills</span>
+        <h2 class="section-title">Tech <span class="accent">Stack</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal-up" data-delay="0">
+          <div class="skill-icon"><i class="fab fa-microsoft"></i></div>
+          <h4>.NET / C#</h4>
+          <p>Core language & runtime for building enterprise-grade backend applications.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+        </div>
+        <div class="skill-card reveal-up" data-delay="80">
+          <div class="skill-icon aspnet"><i class="fas fa-layer-group"></i></div>
+          <h4>ASP.NET Core</h4>
+          <p>High-performance web framework for building RESTful APIs and web apps.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+        </div>
+        <div class="skill-card reveal-up" data-delay="160">
+          <div class="skill-icon sql"><i class="fas fa-database"></i></div>
+          <h4>SQL Server</h4>
+          <p>Relational database design, optimization, stored procedures, indexing.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+        </div>
+        <div class="skill-card reveal-up" data-delay="240">
+          <div class="skill-icon ef"><i class="fas fa-link"></i></div>
+          <h4>Entity Framework</h4>
+          <p>ORM for .NET — Code First migrations, LINQ queries, complex relationships.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+        </div>
+        <div class="skill-card reveal-up" data-delay="320">
+          <div class="skill-icon docker"><i class="fab fa-docker"></i></div>
+          <h4>Docker</h4>
+          <p>Containerizing .NET apps for consistent deployment across environments.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+        </div>
+        <div class="skill-card reveal-up" data-delay="400">
+          <div class="skill-icon git"><i class="fab fa-git-alt"></i></div>
+          <h4>Git</h4>
+          <p>Version control, branching strategies, pull requests & code reviews.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+        </div>
+        <div class="skill-card reveal-up" data-delay="480">
+          <div class="skill-icon linux"><i class="fab fa-linux"></i></div>
+          <h4>Linux</h4>
+          <p>Server management, shell scripting, deploying .NET apps on Ubuntu.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+        </div>
+        <div class="skill-card reveal-up" data-delay="560">
+          <div class="skill-icon js"><i class="fab fa-js-square"></i></div>
+          <h4>JavaScript</h4>
+          <p>Frontend scripting for dynamic interactions, fetch APIs, and DOM manipulation.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+        </div>
+        <div class="skill-card reveal-up" data-delay="640">
+          <div class="skill-icon html"><i class="fab fa-html5"></i></div>
+          <h4>HTML & CSS</h4>
+          <p>Semantic markup and modern styling for clean, accessible web interfaces.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-card reveal-up" data-delay="720">
+          <div class="skill-icon api"><i class="fas fa-plug"></i></div>
+          <h4>REST API Design</h4>
+          <p>Designing scalable, versioned, and well-documented RESTful APIs.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="93"></div></div>
+        </div>
+        <div class="skill-card reveal-up" data-delay="800">
+          <div class="skill-icon arch"><i class="fas fa-sitemap"></i></div>
+          <h4>Clean Architecture</h4>
+          <p>SOLID principles, DI, Repository pattern, CQRS, layered separation.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="87"></div></div>
+        </div>
+        <div class="skill-card reveal-up" data-delay="880">
+          <div class="skill-icon jwt"><i class="fas fa-shield-alt"></i></div>
+          <h4>JWT / Auth</h4>
+          <p>Implementing secure authentication with JWT, OAuth2, and Identity Framework.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       PROJECTS SECTION
+  ══════════════════════════════════════ -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// Projects</span>
+        <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card reveal-up" data-delay="0">
+          <div class="project-img-wrapper">
+            <img src="images/projects/project1.png" alt="E-Commerce REST API" class="project-img" />
+            <div class="project-overlay">
+              <div class="project-overlay-links">
+                <a href="#" class="overlay-btn" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" class="overlay-btn" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-number">01</div>
+            <h3 class="project-title">E-Commerce REST API</h3>
+            <p class="project-desc">A fully-featured e-commerce backend with product catalog, cart management, orders, payment processing integration, and admin dashboard. Handles 500+ concurrent users.</p>
+            <div class="project-tech">
+              <span>ASP.NET Core</span><span>SQL Server</span><span>EF Core</span><span>JWT</span><span>Redis</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="proj-link"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="proj-link accent-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal-up" data-delay="150">
+          <div class="project-img-wrapper">
+            <img src="images/projects/project2.png" alt="Task Management API" class="project-img" />
+            <div class="project-overlay">
+              <div class="project-overlay-links">
+                <a href="#" class="overlay-btn" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" class="overlay-btn" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-number">02</div>
+            <h3 class="project-title">Task Management System</h3>
+            <p class="project-desc">A real-time collaborative project management API with Sprint planning, Kanban board support, role-based access control, and SignalR real-time notifications.</p>
+            <div class="project-tech">
+              <span>ASP.NET Core</span><span>SignalR</span><span>SQL Server</span><span>Identity</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="proj-link"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="proj-link accent-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card reveal-up" data-delay="300">
+          <div class="project-img-wrapper">
+            <img src="images/projects/project3.png" alt="Hospital Management System" class="project-img" />
+            <div class="project-overlay">
+              <div class="project-overlay-links">
+                <a href="#" class="overlay-btn" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" class="overlay-btn" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-number">03</div>
+            <h3 class="project-title">Hospital Management System</h3>
+            <p class="project-desc">Enterprise-grade HMS backend managing patients, doctors, appointments, and billing. Features automated EMR records, analytics dashboards, and HIPAA-compliant data handling.</p>
+            <div class="project-tech">
+              <span>ASP.NET Core</span><span>SQL Server</span><span>EF Core</span><span>Clean Arch</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="proj-link"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="proj-link accent-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       FEEDBACK SECTION
+  ══════════════════════════════════════ -->
+  <section id="feedback" class="section feedback-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// Testimonials</span>
+        <h2 class="section-title">What People <span class="accent">Say</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="testimonials-wrapper reveal-up">
+        <div class="testimonials-track" id="testimonials-track">
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="testimonial-text">Ahmed delivered an incredibly well-structured REST API for our e-commerce platform. His understanding of clean architecture and performance optimization was outstanding. The codebase was clean, documented, and a joy to maintain.</p>
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">SA</div>
+              <div class="author-info">
+                <strong>Sara Ahmed</strong>
+                <span>CTO, ShopFlow Egypt</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="testimonial-text">Working with Ahmed was a remarkable experience. He designed our hospital management database from scratch with exceptional attention to data integrity. The system handles thousands of records without breaking a sweat. Truly a backend wizard.</p>
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">MK</div>
+              <div class="author-info">
+                <strong>Mohammed Kamal</strong>
+                <span>Project Manager, MedSys</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="testimonial-text">Ahmed refactored our legacy .NET codebase into a modern Clean Architecture solution in just 3 weeks. Our API response times improved by 60% and the new maintainable structure allowed our team to ship features 3x faster afterward.</p>
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">LT</div>
+              <div class="author-info">
+                <strong>Laila Tarek</strong>
+                <span>Lead Developer, TechVenture</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="testimonial-text">Ahmed's understanding of SQL Server optimization is rare. He reduced our most expensive database query from 12 seconds to under 200ms using proper indexing and query restructuring. Exceptional professional, highly recommended.</p>
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">OR</div>
+              <div class="author-info">
+                <strong>Omar Rashad</strong>
+                <span>Backend Lead, DataCore Egypt</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-controls">
+          <button class="testimonial-btn" id="prev-btn"><i class="fas fa-chevron-left"></i></button>
+          <div class="testimonial-dots" id="testimonial-dots"></div>
+          <button class="testimonial-btn" id="next-btn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SERVICES SECTION
+  ══════════════════════════════════════ -->
+  <section id="services" class="section services-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// Services</span>
+        <h2 class="section-title">What I <span class="accent">Offer</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal-up" data-delay="0">
+          <div class="service-icon"><i class="fas fa-server"></i></div>
+          <h3>Backend Development</h3>
+          <p>Building robust, scalable .NET backends using ASP.NET Core 8 with clean architecture, SOLID principles, and high test coverage.</p>
+          <div class="service-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="service-card reveal-up" data-delay="100">
+          <div class="service-icon"><i class="fas fa-plug"></i></div>
+          <h3>API Development</h3>
+          <p>Designing RESTful APIs following industry standards — versioning, authentication, rate limiting, error handling, and Swagger documentation.</p>
+          <div class="service-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="service-card reveal-up" data-delay="200">
+          <div class="service-icon"><i class="fas fa-database"></i></div>
+          <h3>Database Design</h3>
+          <p>Designing normalized SQL Server schemas, optimizing queries, writing stored procedures, and implementing efficient indexing strategies.</p>
+          <div class="service-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="service-card reveal-up" data-delay="300">
+          <div class="service-icon"><i class="fas fa-sitemap"></i></div>
+          <h3>System Architecture</h3>
+          <p>Architecting multi-tier systems with Clean Architecture, microservices patterns, Domain-Driven Design, and cloud-ready deployments.</p>
+          <div class="service-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="service-card reveal-up" data-delay="400">
+          <div class="service-icon"><i class="fas fa-tachometer-alt"></i></div>
+          <h3>Performance Optimization</h3>
+          <p>Profiling and optimizing slow .NET apps — query optimization, caching strategies with Redis, async/await patterns, and response compression.</p>
+          <div class="service-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="service-card reveal-up" data-delay="500">
+          <div class="service-icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>Security & Authentication</h3>
+          <p>Implementing secure authentication flows with JWT, OAuth2, ASP.NET Core Identity, role-based authorization, and data encryption.</p>
+          <div class="service-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       GET IN TOUCH / CONTACT SECTION
+  ══════════════════════════════════════ -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// Contact</span>
+        <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+        <div class="section-line"></div>
+        <p class="section-subtitle">Have a project in mind or want to discuss backend solutions? Let's talk.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Info -->
+        <div class="contact-info reveal-left">
+          <div class="contact-info-item">
+            <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+            <div class="ci-text">
+              <span class="ci-label">Email</span>
+              <a href="mailto:ahmed@example.com">ahmed@example.com</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="ci-icon"><i class="fas fa-phone"></i></div>
+            <div class="ci-text">
+              <span class="ci-label">Phone</span>
+              <a href="tel:+201001234567">+20 100 123 4567</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="ci-text">
+              <span class="ci-label">Location</span>
+              <span>Zagazig, Sharqia, Egypt</span>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="ci-icon"><i class="fab fa-linkedin"></i></div>
+            <div class="ci-text">
+              <span class="ci-label">LinkedIn</span>
+              <a href="https://linkedin.com/in/ahmedhassan" target="_blank">linkedin.com/in/ahmedhassan</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="ci-icon"><i class="fab fa-github"></i></div>
+            <div class="ci-text">
+              <span class="ci-label">GitHub</span>
+              <a href="https://github.com/ahmedhassan" target="_blank">github.com/ahmedhassan</a>
+            </div>
+          </div>
+          <div class="contact-social">
+            <a href="#" class="social-btn" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-btn" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="social-btn" title="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" class="social-btn" title="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrapper reveal-right">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <div class="input-wrapper">
+                <i class="fas fa-user input-icon"></i>
+                <input type="text" id="name" name="name" placeholder="John Doe" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <div class="input-wrapper">
+                <i class="fas fa-envelope input-icon"></i>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <div class="input-wrapper">
+                <i class="fas fa-tag input-icon"></i>
+                <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <div class="input-wrapper textarea-wrapper">
+                <i class="fas fa-comment input-icon textarea-icon"></i>
+                <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fas fa-paper-plane"></i>
+              <span>Send Message</span>
+              <div class="btn-glow"></div>
+            </button>
+            <div class="form-status" id="form-status"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-glow"></div>
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo">
+            <span class="logo-bracket"> &lt; </span> 3boody Ismail <span class="logo-bracket"> / &gt; </span>
+          </a>
+          <p class="footer-tagline">Building the backend that powers the future.</p>
+        </div>
+        <div class="footer-links-group">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Backend Development</a></li>
+            <li><a href="#services">API Design</a></li>
+            <li><a href="#services">Database Design</a></li>
+            <li><a href="#services">Performance Tuning</a></li>
+          </ul>
+        </div>
+        <div class="footer-social-group">
+          <h4>Connect</h4>
+          <div class="footer-socials">
+            <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="#" title="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" title="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 <span class="accent">Abdalrhman Ismail</span> . All rights reserved .</p>
+        <p class="footer-made">Made with <i class="fas fa-heart accent"> </i> & <span class="c-keyword"> .NET </span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="back-to-top" title="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
